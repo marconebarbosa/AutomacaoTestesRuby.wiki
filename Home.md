@@ -8,7 +8,16 @@
 ## Git
 1. Acessar o [LINK](https://git-scm.com/download/win)e realizar a instalação. 
 
-## 
+## ChromeDriver
+O driver é o responsável pela comunicação e controle do navegador, e cada navegador possui o seu driver específico.  É necessário baixar e configurar o driver na sua máquina.
+
+**Passo a passo WINDOWNS:**
+1. No C:, crie a pasta "WebDriver" e dentro dela outra pasta "bin"
+2. Acesse o site referente ao seu navegador e baixe a versão do driver. 
+> * [Chrome](https://chromedriver.chromium.org/downloads) Selecione o driver que tenha a versão igual ou superior a versão do seu navegador. 
+> * [firefox](https://github.com/mozilla/geckodriver/releases) 
+3. Extraia o arquivo chromedriver.exe e coloque na pasta bin, criada no passo 1.
+2. abra o cmd e digite o comando: `setx /m path "%path%;C:\WebDriver\bin\"`
 
 
 ## Instalações opcionais: 
